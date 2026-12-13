@@ -17,4 +17,5 @@ return {
   { import = "astrocommunity.pack.swift" },
   { import = "astrocommunity.pack.xml" },
   { import = "astrocommunity.pack.yaml" },
+  { import = "astrocommunity.pack.clojure" },
 }

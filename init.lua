@@ -23,5 +23,8 @@ if not pcall(require, "lazy") then
   vim.cmd.quit()
 end
 
+-- The canonical Neovim/Lazy.nvim way to do it—leader keys should be set before any mappings are defined.
+vim.g.maplocalleader = "-"
+
 require "lazy_setup"
 require "polish"
